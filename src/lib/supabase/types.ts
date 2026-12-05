@@ -661,6 +661,8 @@ export type Database = {
           guepex_from_wilaya: string | null;
           id: number;
           legal_name: string | null;
+          logo_dark_url: string | null;
+          favicon_url: string | null;
           logo_url: string | null;
           name: string;
           nif: string | null;
@@ -696,6 +698,8 @@ export type Database = {
           guepex_from_wilaya?: string | null;
           id?: number;
           legal_name?: string | null;
+          logo_dark_url?: string | null;
+          favicon_url?: string | null;
           logo_url?: string | null;
           name?: string;
           nif?: string | null;
@@ -731,6 +735,8 @@ export type Database = {
           guepex_from_wilaya?: string | null;
           id?: number;
           legal_name?: string | null;
+          logo_dark_url?: string | null;
+          favicon_url?: string | null;
           logo_url?: string | null;
           name?: string;
           nif?: string | null;

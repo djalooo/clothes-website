@@ -16,7 +16,7 @@
  * carrier retries deliveries, so a plain append would apply a status transition
  * twice; the unique constraint makes the retry a no-op.
  */
-import { createClient } from "jsr:@supabase/supabase-js@2";
+import { createClient } from "npm:@supabase/supabase-js@2";
 
 const SECRET = Deno.env.get("GUEPEX_WEBHOOK_SECRET") ?? "";
 
