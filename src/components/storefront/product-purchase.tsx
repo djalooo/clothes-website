@@ -86,7 +86,7 @@ export function AddToCart({
   quantity: number;
   setQuantity: React.Dispatch<React.SetStateAction<number>>;
 }) {
-  const { t, locale } = useI18n();
+  const { t } = useI18n();
   const { add } = useCart();
 
   const handleAdd = () => {
@@ -108,7 +108,7 @@ export function AddToCart({
   return (
     <div className="flex flex-col gap-3">
       <div className="flex flex-wrap items-center gap-3">
-        <span className="ci-qty !h-11">
+        <span className="ci-qty h-11!">
           <button
             type="button"
             onClick={() => setQuantity((q) => Math.max(1, q - 1))}
