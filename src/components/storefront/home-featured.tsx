@@ -16,11 +16,7 @@ export function FeaturedObjects({ products }: { products: CatalogueProduct[] }) 
         </Link>
       </div>
 
-      {products.length === 0 ? (
-        <NoProducts />
-      ) : (
-        <ProductGrid products={products} />
-      )}
+      {products.length === 0 ? <NoProducts /> : <ProductGrid products={products} />}
     </section>
   );
 }

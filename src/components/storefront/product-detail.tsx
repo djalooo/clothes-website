@@ -101,7 +101,6 @@ export function ProductDetail({ product }: { product: CatalogueProduct }) {
             <p className="whitespace-pre-line text-sm text-on-surface-muted">{description}</p>
           </div>
         )}
-
       </div>
     </div>
   );

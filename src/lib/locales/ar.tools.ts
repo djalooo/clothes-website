@@ -40,8 +40,7 @@ export const arTools = {
   "admin.setup.contact": "كيف يتواصل معك الزبائن",
   "admin.setup.contactHint": "الزبون يتصل أو يراسلك على هذا الرقم بخصوص طلبه. ضع رقماً ترد عليه.",
   "admin.setup.delivery": "أسعار التوصيل",
-  "admin.setup.deliveryHint":
-    "سعر للشمال وسعر للجنوب. يمكنك تعديل أي ولاية لاحقاً من صفحة التوصيل.",
+  "admin.setup.deliveryHint": "سعر للشمال وسعر للجنوب. يمكنك تعديل أي ولاية لاحقاً من صفحة التوصيل.",
   "admin.setup.north": "الشمال والهضاب (دج)",
   "admin.setup.south": "ولايات الجنوب (دج)",
   "admin.setup.freeAbove": "توصيل مجاني ابتداءً من (دج، 0 = أبداً)",

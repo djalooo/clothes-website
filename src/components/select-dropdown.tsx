@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-export type SelectDropdownOption<Value extends string> = {
+type SelectDropdownOption<Value extends string> = {
   value: Value;
   label: string;
 };
@@ -71,10 +71,7 @@ function useSelectDropdown<Value extends string>({
     }
   };
 
-  const handleOptionKeyDown = (
-    event: React.KeyboardEvent<HTMLButtonElement>,
-    index: number,
-  ) => {
+  const handleOptionKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>, index: number) => {
     let nextIndex: number | undefined;
 
     if (event.key === "ArrowDown") nextIndex = (index + 1) % options.length;

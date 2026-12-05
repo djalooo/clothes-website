@@ -150,10 +150,7 @@ function MobileNavigation({
             {link.label}
           </Link>
         ))}
-        <ThemeToggle
-          className="mobile-menu-theme-toggle mt-2 sm:hidden"
-          showLabel
-        />
+        <ThemeToggle className="mobile-menu-theme-toggle mt-2 sm:hidden" showLabel />
         <LocaleSwitcher className="mt-2 sm:hidden" />
       </nav>
     </div>

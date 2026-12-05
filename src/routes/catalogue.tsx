@@ -13,9 +13,7 @@ export const Route = createFileRoute("/catalogue")({
   // Prefetched so the server sends products rather than an empty grid.
   loader: async ({ context, deps }) => {
     await context.queryClient
-      .ensureQueryData(
-        cataloguePageQuery({ ...EMPTY_FILTERS, categorySlug: deps.categorySlug }, 1),
-      )
+      .ensureQueryData(cataloguePageQuery({ ...EMPTY_FILTERS, categorySlug: deps.categorySlug }, 1))
       .catch(() => null);
   },
   head: ({ match }) => ({

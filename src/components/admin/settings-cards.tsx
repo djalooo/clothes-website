@@ -75,10 +75,7 @@ export function IdentityCard({ form, set }: { form: SettingsDraft; set: Settings
         </Field>
         <div className="flex flex-col gap-4">
           <LogoField value={form.logo_url} onChange={(url) => set("logo_url", url)} />
-          <DarkLogoField
-            value={form.logo_dark_url}
-            onChange={(url) => set("logo_dark_url", url)}
-          />
+          <DarkLogoField value={form.logo_dark_url} onChange={(url) => set("logo_dark_url", url)} />
           <FaviconField value={form.favicon_url} onChange={(url) => set("favicon_url", url)} />
         </div>
         <ColorField value={form.brand_color} onChange={(color) => set("brand_color", color)} />

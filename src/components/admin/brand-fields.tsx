@@ -13,11 +13,7 @@ type BrandImageFieldProps = {
   onChange: (url: string | null) => void;
 };
 
-function BrandImageField({
-  kind,
-  value,
-  onChange,
-}: BrandImageFieldProps) {
+function BrandImageField({ kind, value, onChange }: BrandImageFieldProps) {
   const { t } = useI18n();
   const input = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);

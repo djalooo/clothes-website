@@ -18,10 +18,7 @@ export function ThemeToggle({
 
   useEffect(() => {
     const syncTheme = (event: Event) => {
-      if (
-        event instanceof CustomEvent &&
-        (event.detail === "light" || event.detail === "dark")
-      ) {
+      if (event instanceof CustomEvent && (event.detail === "light" || event.detail === "dark")) {
         setTheme(event.detail);
       }
     };
