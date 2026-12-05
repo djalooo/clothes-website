@@ -31,7 +31,7 @@ export function SiteHeader() {
   ] as const;
 
   return (
-    <header className="editorial-header sticky top-0 z-30 border-b border-outline bg-nav-bg/95 backdrop-blur supports-[backdrop-filter]:bg-nav-bg/80">
+    <header className="editorial-header sticky top-0 z-30 border-b border-outline bg-nav-bg/95 backdrop-blur supports-backdrop-filter:bg-nav-bg/80">
       <div className="editorial-header-inner container-page flex h-16 items-center gap-3">
         <button
           type="button"
@@ -57,14 +57,14 @@ export function SiteHeader() {
                 <img
                   src={settings.logo_url}
                   alt=""
-                  className="brand-logo-light col-start-1 row-start-1 h-9 max-w-[120px] object-contain"
+                  className="brand-logo-light col-start-1 row-start-1 h-9 max-w-30 object-contain"
                 />
               )}
               {settings.logo_dark_url && (
                 <img
                   src={settings.logo_dark_url}
                   alt=""
-                  className="brand-logo-dark col-start-1 row-start-1 h-9 max-w-[120px] object-contain"
+                  className="brand-logo-dark col-start-1 row-start-1 h-9 max-w-30 object-contain"
                 />
               )}
             </span>
@@ -109,7 +109,7 @@ export function SiteHeader() {
             {count > 0 && (
               <span
                 aria-hidden="true"
-                className="absolute -top-1 -end-1 grid size-5 place-items-center rounded-full bg-primary font-mono text-[0.65rem] font-semibold text-on-primary"
+                className="absolute -top-1 -inset-e-1 grid size-5 place-items-center rounded-full bg-primary font-mono text-[0.65rem] font-semibold text-on-primary"
               >
                 {count > 99 ? "99+" : count}
               </span>
